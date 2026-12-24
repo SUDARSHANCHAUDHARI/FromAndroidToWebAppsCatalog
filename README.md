@@ -1,6 +1,6 @@
 # Android-to-Web Apps Catalog
 
-Private umbrella catalog for the **18** repositories in the SudarshanTechLabs **Android-to-Web Apps** category.
+Private umbrella catalog for the **19** repositories in the SudarshanTechLabs **Android-to-Web Apps** category.
 
 ## Repositories
 
@@ -9,6 +9,7 @@ Private umbrella catalog for the **18** repositories in the SudarshanTechLabs **
 | [DreamWeaveWebApp](https://github.com/SUDARSHANCHAUDHARI/DreamWeaveWebApp) | Web version of DreamWeave for dream journaling, recall notes, reflection, recurring themes, and helping users notice patterns in their dreams over time. | TypeScript | Private |
 | [FitQuickWebApp](https://github.com/SUDARSHANCHAUDHARI/FitQuickWebApp) | Web version of FitQuick for short workouts, quick fitness routines, lightweight exercise tracking, and wellness habits that fit into a busy day. | TypeScript | Private |
 | [FocusPulseWebApp](https://github.com/SUDARSHANCHAUDHARI/FocusPulseWebApp) | Web version of FocusPulse for focus sessions, productivity rhythms, lightweight timers, and habit support for users trying to protect deep-work time. | TypeScript | Private |
+| [GitGetAppVaultWebApp](https://github.com/SUDARSHANCHAUDHARI/GitGetAppVaultWebApp) | Web version of GitGetAppVault (Next.js) | TypeScript | Private |
 | [GratitudeGlowWebApp](https://github.com/SUDARSHANCHAUDHARI/GratitudeGlowWebApp) | Web version of GratitudeGlow for gratitude journaling, positive reflection, daily prompts, and building a gentle habit around noticing good moments. | TypeScript | Private |
 | [HabitForgeWebApp](https://github.com/SUDARSHANCHAUDHARI/HabitForgeWebApp) | Web version of HabitForge for building routines, tracking habits, reviewing streaks, and helping users turn small repeatable actions into long-term progress. | TypeScript | Private |
 | [HydraTrackWebApp](https://github.com/SUDARSHANCHAUDHARI/HydraTrackWebApp) | Web version of HydraTrack for hydration reminders, water intake goals, daily streaks, and simple wellness tracking around drinking enough water. | TypeScript | Private |
