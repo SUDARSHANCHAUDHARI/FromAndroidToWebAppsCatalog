@@ -1,29 +1,41 @@
 # Android-to-Web Apps Category Audit
 
-Audit date: 2026-08-10
-
-> **Stale:** this audit is dated 2026-08-10 and has not been regenerated. It counts 18 repositories; README.md now lists 19, so the figures below are out of date.
+Audit date: 2026-12-25
 
 > **Snapshot:** metadata from the audit date only (counts, visibility, dirty state). It says nothing about code health or release readiness; see each repo's own review notes.
 
 ## Summary
 
-- Repositories: 18
-- Private: 18
+- Repositories: 19
+- Private: 19
 - Public: 0
 - Archived: 0
-- Root README present: 18/18
-- Local repositories with uncommitted changes: 0/18
+- Root README present: 19/19
+- Local repositories with uncommitted changes: 13/19
 
 ## Primary languages
 
 | Language | Repositories |
 |---|---:|
-| TypeScript | 18 |
+| TypeScript | 19 |
 
 ## Local worktrees requiring care
 
-No local repository in this category had uncommitted changes during the inventory.
+These repositories had local changes during inventory. The catalog process did not edit, stage, commit, stash, or discard them:
+
+- DreamWeaveWebApp (1 status entry)
+- FocusPulseWebApp (1 status entry)
+- GratitudeGlowWebApp (1 status entry)
+- HabitForgeWebApp (2 status entries)
+- HydraTrackWebApp (1 status entry)
+- LifeChronicleWebApp (1 status entry)
+- ManifestMojoWebApp (2 status entries)
+- Method369WebApp (3 status entries)
+- MoodFlowWebApp (2 status entries)
+- MyFamilyTrackerWebApp (2 status entries)
+- PocketDeskiesAndroidWebApp (1 status entry)
+- RemindToDeleteAppsWebApp (1 status entry)
+- RemindToDeleteMediaWebApp (1 status entry)
 
 ## Missing root README files
 
